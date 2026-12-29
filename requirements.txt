@@ -1,0 +1,9 @@
+google-genai
+pydantic
+python-dotenv
+mss
+Pillow
+pywin32
+psutil
+pynput
+PyQt6
